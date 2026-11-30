@@ -9,7 +9,7 @@
 	<version>${revision}</version>
 
 	<properties>
-		<revision>1.0.7-SNAPSHOT</revision>
+		<revision>1.0.7</revision>
 	</properties>
 
 	<repositories>
