@@ -6,7 +6,11 @@
 
 	<groupId>org.kairosdb</groupId>
 	<artifactId>JMXReporter</artifactId>
-	<version>1.0.7-SNAPSHOT</version>
+	<version>${revision}</version>
+
+	<properties>
+		<revision>1.0.7-SNAPSHOT</revision>
+	</properties>
 
 	<repositories>
 		<repository>
